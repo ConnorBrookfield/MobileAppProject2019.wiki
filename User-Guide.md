@@ -9,9 +9,8 @@ In this guide, I will show you how to use the application.
 **4.)** Run the application by typing "**_ionic serve_**" in the command prompt, or "**_ionic serve --lab_**" for a mobile view.
 
 ## Using the Application
-_Once you start the application, it is very easy to navigate and use._<br><br>
+_Once you start the application, it is very easy to navigate and use._
 ***
-
 **1.)** Choose a search parameter, from the drop down menu.<br><br>
 **2.)** Type in the search bar the search term that correlates with the selected drop down menu option.<br><br>
 **3.)** Press Enter.<br><br>
