@@ -3,15 +3,11 @@
 In this guide, I will show you how to use the application.
 
 ## Getting Started
-=======================
-<br>
-1.) Start off my Git cloning the REPO.
-<br>
-2.) Direct to the download directory of the REPO.
-<br>
-3.) Open up a command terminal and navigate to the "g00361129" folder.
-<br>
-4.) Run the application by typing "ionic serve" in the command prompt, or "ionic serve --lab" for a mobile view.
+=======================<br>
+**1.)** Start off my Git cloning the REPO.<br>
+**2.)** Direct to the download directory of the REPO.<br>
+**3.)** Open up a command terminal and navigate to the "**g00361129**" folder.<br>
+**4.)** Run the application by typing "**_ionic serve_**" in the command prompt, or "**_ionic serve --lab_**" for a mobile view.
 
 ## Using the Application
 =======================<br>
